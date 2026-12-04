@@ -127,8 +127,10 @@
   .ratio iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .clip figcaption{margin-top:10px;font-size:.95rem;color:var(--ink-2)}
   .reels{display:flex;gap:20px;overflow-x:auto;margin-top:32px;padding-bottom:8px;scroll-snap-type:x mandatory}
-  .reel{flex:none;width:320px;height:570px;border-radius:var(--radius);overflow:hidden;background:#fff;scroll-snap-align:start}
-  .reel iframe{width:100%;height:100%;border:0}
+  .reel{flex:none;width:240px;height:426px;border-radius:var(--radius);overflow:hidden;background:#000;scroll-snap-align:start;position:relative;text-decoration:none;display:block}
+  .reel img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+  .reel:hover img{transform:scale(1.04)}
+  .reel span{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(21,23,31,.85);color:#fff;font-weight:600;font-size:.9rem;text-align:center;padding:10px;border-radius:999px}
   footer{background:#0e0f15;color:#8b8f9c;font-size:.85rem;padding:24px 0;text-align:center}
 </style>
 </head>
@@ -319,10 +321,22 @@
         </figure>
     </div>
     <div class="reels">
-        <div class="reel"><iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1950978839677556&show_text=false&width=320" title="Reel di Radio Delta 1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-        <div class="reel"><iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1753264782346932&show_text=false&width=320" title="Reel di Radio Delta 1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-        <div class="reel"><iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F4443078719270320&show_text=false&width=320" title="Reel di Radio Delta 1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-        <div class="reel"><iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D455905333207872%26set%3Dpcb.455921789872893&show_text=true&width=320" title="Foto di Radio Delta 1" loading="lazy"></iframe></div>
+      <a class="reel" href="https://www.facebook.com/reel/1950978839677556" target="_blank" rel="noopener">
+        <img src="media/fb-reel-1.jpg" alt="Reel di Radio Delta 1 con Daniele Di Ianni" loading="lazy">
+        <span>Guarda su Facebook</span>
+      </a>
+      <a class="reel" href="https://www.facebook.com/reel/1753264782346932" target="_blank" rel="noopener">
+        <img src="media/fb-reel-2.jpg" alt="Reel di Radio Delta 1 con Daniele Di Ianni" loading="lazy">
+        <span>Guarda su Facebook</span>
+      </a>
+      <a class="reel" href="https://www.facebook.com/reel/4443078719270320" target="_blank" rel="noopener">
+        <img src="media/fb-reel-3.jpg" alt="Reel di Radio Delta 1 con Daniele Di Ianni" loading="lazy">
+        <span>Guarda su Facebook</span>
+      </a>
+      <a class="reel" href="https://www.facebook.com/photo/?fbid=455905333207872&amp;set=pcb.455921789872893" target="_blank" rel="noopener">
+        <img src="media/fb-foto.jpg" alt="Foto di Radio Delta 1 con Daniele Di Ianni" loading="lazy">
+        <span>Guarda su Facebook</span>
+      </a>
     </div>
   </div>
 </section>
