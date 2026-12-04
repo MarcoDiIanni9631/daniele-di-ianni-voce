@@ -120,6 +120,15 @@
   .contact .btns{justify-content:center}
   .contact-lines{margin-top:28px;color:#c9ccd6;font-size:.98rem}
   .contact-photo{width:160px;height:160px;border-radius:50%;object-fit:cover;object-position:top;margin:0 auto 28px;background:#f4f4f4}
+  .clips{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:40px}
+  @media (max-width:760px){.clips{grid-template-columns:1fr}}
+  .clip{margin:0}
+  .ratio{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:#000}
+  .ratio iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .clip figcaption{margin-top:10px;font-size:.95rem;color:var(--ink-2)}
+  .reels{display:flex;gap:20px;overflow-x:auto;margin-top:32px;padding-bottom:8px;scroll-snap-type:x mandatory}
+  .reel{flex:none;width:320px;height:570px;border-radius:var(--radius);overflow:hidden;background:#fff;scroll-snap-align:start}
+  .reel iframe{width:100%;height:100%;border:0}
   footer{background:#0e0f15;color:#8b8f9c;font-size:.85rem;padding:24px 0;text-align:center}
 </style>
 </head>
@@ -132,6 +141,7 @@
       <li><a href="#ascolta">Ascolta</a></li>
       <li><a href="#servizi">Cosa faccio</a></li>
       <li><a href="#eventi">Eventi</a></li>
+      <li><a href="#video">Video</a></li>
       <li><a href="#podcast">Interviste</a></li>
       <li><a href="#chi-sono">Chi sono</a></li>
       <li><a href="#contatti">Contatti</a></li>
@@ -186,6 +196,30 @@
           <div class="title">Demo 2</div>
           <div class="bar"><i></i></div>
           <div class="time">0:00 / 0:40</div>
+        </div>
+      </div>
+      <div class="player" data-src="media/demo-3.mp3">
+        <button class="play" aria-label="Riproduci"></button>
+        <div class="info">
+          <div class="title">Demo 3</div>
+          <div class="bar"><i></i></div>
+          <div class="time">0:00 / 0:39</div>
+        </div>
+      </div>
+      <div class="player" data-src="media/demo-4.mp3">
+        <button class="play" aria-label="Riproduci"></button>
+        <div class="info">
+          <div class="title">Demo 4</div>
+          <div class="bar"><i></i></div>
+          <div class="time">0:00 / 0:33</div>
+        </div>
+      </div>
+      <div class="player" data-src="media/demo-5.mp3">
+        <button class="play" aria-label="Riproduci"></button>
+        <div class="info">
+          <div class="title">Demo 5</div>
+          <div class="bar"><i></i></div>
+          <div class="time">0:00 / 0:36</div>
         </div>
       </div>
     </div>
@@ -257,6 +291,38 @@
     <p class="lead">Su Radio Delta 1, la radio di Abruzzo, Molise, Marche e Puglia. Questo sono io, dall'altra parte.</p>
     <div class="videos">
       <video src="media/studio-orizzontale.mp4" poster="media/studio-orizzontale.jpg" controls preload="none" playsinline></video>
+    </div>
+  </div>
+</section>
+
+<section id="video">
+  <div class="wrap">
+    <div class="eyebrow">Video</div>
+    <h2>Guardami all'opera</h2>
+    <p class="lead">In radio con gli ospiti, sul palco alle cerimonie e in giro per gli eventi.</p>
+    <div class="clips">
+        <figure class="clip">
+          <div class="ratio"><iframe src="https://www.youtube-nocookie.com/embed/w7_Xer35hLs" title="Gli Scena Muta ospiti su Radio Delta 1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+          <figcaption>Gli Scena Muta ospiti su Radio Delta 1</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="ratio"><iframe src="https://www.youtube-nocookie.com/embed/hwszwZSb7oE" title="Estatica: intervista a Gianni Taucci, presidente della Marina di Pescara" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+          <figcaption>Estatica: intervista a Gianni Taucci, presidente della Marina di Pescara</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="ratio"><iframe src="https://www.youtube-nocookie.com/embed/itxZchkXo4k?start=792" title="Atessa: cerimonia per i diplomati con il massimo dei voti" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+          <figcaption>Atessa: cerimonia per i diplomati con il massimo dei voti</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="ratio"><iframe src="https://www.youtube-nocookie.com/embed/j4aiJ8e3_y0?start=22" title="Atessa: cittadinanza onoraria all'Arma dei Carabinieri" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+          <figcaption>Atessa: cittadinanza onoraria all'Arma dei Carabinieri</figcaption>
+        </figure>
+    </div>
+    <div class="reels">
+        <div class="reel"><iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1950978839677556&show_text=false&width=320" title="Reel di Radio Delta 1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <div class="reel"><iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1753264782346932&show_text=false&width=320" title="Reel di Radio Delta 1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <div class="reel"><iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F4443078719270320&show_text=false&width=320" title="Reel di Radio Delta 1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <div class="reel"><iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D455905333207872%26set%3Dpcb.455921789872893&show_text=true&width=320" title="Foto di Radio Delta 1" loading="lazy"></iframe></div>
     </div>
   </div>
 </section>
